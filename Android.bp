@@ -15,6 +15,7 @@ commonSharedLibraries = [
 
 cc_library_shared {
     name: "libcryptfs_hw",
+    enabled: false,
     header_libs: ["libhardware_headers",
                   "libcryptfshw_hidl_headers",],
     srcs: sourceFiles,
